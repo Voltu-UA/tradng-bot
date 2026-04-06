@@ -1,0 +1,17 @@
+{
+  "name": "bybit-bots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple long-running Node.js bot process for VPS hosting with PM2",
+  "main": "src/bot.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
